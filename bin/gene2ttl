@@ -69,7 +69,7 @@ print OUT "    a void:Dataset ;\n";
 print OUT "    dct:title \"MBGD genes\" ;\n";
 print OUT "    dct:description \"RDF representation of genes in MBGD.\" ;\n";
 print OUT "    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;\n";
-print OUT "    dct:publisher <http://www.nibb.ac.jp> ;\n";
+print OUT "    dct:publisher <https://www.nibb.ac.jp> ;\n";
 print OUT "    dct:creator <$MBGD> ;\n";
 print OUT "    dct:created \"", current_date_time(), "\"^^xsd:dateTime ;\n";
 print OUT "    dct:source <$MBGD> ;\n";
