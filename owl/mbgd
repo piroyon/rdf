@@ -110,14 +110,14 @@
 :Linear 
     a owl:Class ;
     rdfs:label "Linear" ;
-    rdfs:subClassOf :Shape ;
+    rdfs:subClassOf :NucShape ;
     owl:equivalentClass obo:SO_0000987 ;
     rdfs:isDefinedBy <http://purl.jp/bio/11/mbgd> .
 
 :Circular 
     a owl:Class ;
     rdfs:label "Circular" ;
-    rdfs:subClassOf :Shape ;
+    rdfs:subClassOf :NucShape ;
     owl:equivalentClass obo:SO_0000988 ;
     rdfs:isDefinedBy <http://purl.jp/bio/11/mbgd> .
 
